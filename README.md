@@ -40,10 +40,10 @@ and on his blog at [https://www.josephguadagno.net](https://www.josephguadagno.n
 ## Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [How I built Run Aspire Update Script with GitHub Copilot](https://www.josephguadagno.net/2026/06/22/how-i-built-run-aspire-update)
+- [Update Aspire Version Recursively in All Projects and Solutions](https://www.josephguadagno.net/2026/06/22/update-aspire-version-recursively)
 - [Prevent GitHub Copilot from going to sleep](https://www.josephguadagno.net/2026/05/30/prevent-github-copilot-from-going-to-sleep)
 - [Are we the parents in the AI Agent relationship? The drama continues](https://www.josephguadagno.net/2026/04/20/are-we-the-parents-in-the-ai-agent-relationship)
-- [Squad: Tips, Tricks, and Lessons Learned](https://www.josephguadagno.net/2026/03/21/squad-tips-tricks-and-lessons-learned)
-- [JetBrains Rider Settings for Presentations](https://www.josephguadagno.net/2026/02/16/jetbrains-rider-settings-for-presentations)
 <!-- BLOG-POST-LIST:END -->
 
 ## Connect with me
